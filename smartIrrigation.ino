@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID   "TMPL3jq44Rhr7"
-#define BLYNK_TEMPLATE_NAME "Smart Irrigation"
-#define BLYNK_AUTH_TOKEN    "Ow_8VKF76ihCUX4wfXL4xu1EzBcCZDMQ"
+#define BLYNK_TEMPLATE_ID   "Your_Template_ID"
+#define BLYNK_TEMPLATE_NAME "Your_Template_Name"
+#define BLYNK_AUTH_TOKEN    "Your_Auth_Token"
 
 // #define BLYNK_PRINT Serial 
 
@@ -11,8 +11,8 @@
 #include <Preferences.h>
 
 // ------------------- USER CONFIG -------------------
-char ssid[] = "Chandana A"; 
-char pass[] = "06012006";    
+char ssid[] = "Your_WIFI_SSID"; 
+char pass[] = "Your_WIFI_Password";    
 
 // ------------------- PIN DEFINITIONS -------------------
 #define SOIL_PIN      34   // Analog Input
